@@ -1,0 +1,3 @@
+
+print ('Salam World')
+print ('')
